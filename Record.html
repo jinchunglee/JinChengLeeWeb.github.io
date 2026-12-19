@@ -1,11 +1,17 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="dark-theme">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>James Lee's Awards</title>
-    </head>
-<body>
+    <link rel="stylesheet" href="layout.css">
+    <script>
+        if (localStorage.getItem('theme') === 'light-theme') {
+            document.documentElement.classList.remove('dark-theme');
+        }
+    </script>
+</head>
+<body class="awards">
     <header>
         <h1>Personal Awards</h1>
         <nav>

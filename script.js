@@ -26,12 +26,7 @@ document.addEventListener('DOMContentLoaded', function() {
     const toggleSwitch = document.querySelector('.theme-switch input[type="checkbox"]');
     const currentTheme = localStorage.getItem('theme');
 
-    if (currentTheme) {
-        document.documentElement.setAttribute('class', currentTheme);
-        if (currentTheme === 'dark-theme') {
-            toggleSwitch.checked = true;
-        }
-    }
+    toggleSwitch.checked = currentTheme !== 'light-theme';
 
     function switchTheme(e) {
         if (e.target.checked) {
